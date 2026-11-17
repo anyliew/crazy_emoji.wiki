@@ -233,5 +233,3 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 4. 相关截图
 
 > <https://github.com/anyliew/crazy_emoji/issues>
-
-也可以加 [QQ 群](qq_group) 询问，提问前请先看完群规则。

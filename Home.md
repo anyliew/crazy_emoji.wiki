@@ -98,7 +98,6 @@ git clone https://github.com/anyliew/crazy_emoji
 - **投稿素材**：使用 [素材投稿模板](https://github.com/anyliew/crazy_emoji/issues/new?template=feature.yml)
 - **提 PR**：参考上游 [新表情编写指北](https://github.com/MemeCrafters/meme-generator/wiki/%E6%96%B0%E8%A1%A8%E6%83%85%E7%BC%96%E5%86%99%E6%8C%87%E5%8C%97)
 - **修文档**：直接编辑本 Wiki，或提 issue 指出错误
-- **交流群**：[进群注意事项](qq_group)
 
 ## 许可
 

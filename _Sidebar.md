@@ -23,4 +23,3 @@
 - [🏠 首页](Home)
 - [📦 主仓库](https://github.com/anyliew/crazy_emoji)
 - [🐛 问题反馈](https://github.com/anyliew/crazy_emoji/issues)
-- [🐧 QQ 群](qq_group)
