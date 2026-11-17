@@ -2,7 +2,7 @@
 
 **🎈总表情数：35**
 
-> 🤖 由 GitHub Actions 自动更新 · 执行时间（SGT/UTC+8）：2026-10-12 23:51:00
+> 🤖 由 GitHub Actions 自动更新 · 执行时间（SGT/UTC+8）：2026-11-17 20:05:52
 
 
 <table>
@@ -61,22 +61,22 @@
 </tr>
 <tr>
 <td align="center">5</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_random/images/1.png" width="50"></td>
+<td>随机杯子</td>
+<td align="center">1</td>
+<td align="center">0</td>
+<td>&nbsp;</td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_random">fleshlight_random</a></td>
+<td align="center">2025-09-02</td>
+</tr>
+<tr>
+<td align="center">6</td>
 <td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_nrn/images/0.png" width="50"></td>
 <td>乳入娘</td>
 <td align="center">1</td>
 <td align="center">0</td>
 <td>&nbsp;</td>
 <td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_nrn">fleshlight_nrn</a></td>
-<td align="center">2025-09-02</td>
-</tr>
-<tr>
-<td align="center">6</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_random/images/0.png" width="50"></td>
-<td>随机杯子</td>
-<td align="center">1</td>
-<td align="center">0</td>
-<td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_random">fleshlight_random</a></td>
 <td align="center">2025-09-02</td>
 </tr>
 <tr>
@@ -101,22 +101,22 @@
 </tr>
 <tr>
 <td align="center">9</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_kuileishushi/images/0.png" width="50"></td>
-<td>白丝壁女</td>
-<td align="center">1</td>
-<td align="center">0</td>
-<td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_kuileishushi">fleshlight_kuileishushi</a></td>
-<td align="center">2025-07-20</td>
-</tr>
-<tr>
-<td align="center">10</td>
 <td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_mizuki_shiranui/images/0.png" width="50"></td>
 <td>水城不知火</td>
 <td align="center">1</td>
 <td align="center">0</td>
 <td>&nbsp;</td>
 <td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_mizuki_shiranui">fleshlight_mizuki_shiranui</a></td>
+<td align="center">2025-07-20</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_kuileishushi/images/0.png" width="50"></td>
+<td>白丝壁女</td>
+<td align="center">1</td>
+<td align="center">0</td>
+<td>&nbsp;</td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_kuileishushi">fleshlight_kuileishushi</a></td>
 <td align="center">2025-07-20</td>
 </tr>
 <tr>
@@ -141,26 +141,6 @@
 </tr>
 <tr>
 <td align="center">13</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_qiaobenyouxi/images/0.png" width="50"></td>
-<td>桥本友希</td>
-<td align="center">1</td>
-<td align="center">0</td>
-<td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_qiaobenyouxi">fleshlight_qiaobenyouxi</a></td>
-<td align="center">2025-05-30</td>
-</tr>
-<tr>
-<td align="center">14</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_starter_pack/images/0.png" width="50"></td>
-<td>新手礼包</td>
-<td align="center">1</td>
-<td align="center">0</td>
-<td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_starter_pack">fleshlight_starter_pack</a></td>
-<td align="center">2025-05-30</td>
-</tr>
-<tr>
-<td align="center">15</td>
 <td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_xingnai/images/0.png" width="50"></td>
 <td>杏奈</td>
 <td align="center">1</td>
@@ -170,13 +150,33 @@
 <td align="center">2025-05-30</td>
 </tr>
 <tr>
-<td align="center">16</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/huochailu/images/0.png" width="50"></td>
-<td>火柴撸</td>
+<td align="center">14</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_qiaobenyouxi/images/0.png" width="50"></td>
+<td>桥本友希</td>
 <td align="center">1</td>
+<td align="center">0</td>
+<td>&nbsp;</td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_qiaobenyouxi">fleshlight_qiaobenyouxi</a></td>
+<td align="center">2025-05-30</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_starter_pack/images/0.png" width="50"></td>
+<td>新手礼包</td>
+<td align="center">1</td>
+<td align="center">0</td>
+<td>&nbsp;</td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_starter_pack">fleshlight_starter_pack</a></td>
+<td align="center">2025-05-30</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/oral_sex/images/0.png" width="50"></td>
+<td>口</td>
+<td align="center">2</td>
 <td align="center">&nbsp;</td>
 <td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/huochailu">huochailu</a></td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/oral_sex">oral_sex</a></td>
 <td align="center">2025-05-27</td>
 </tr>
 <tr>
@@ -191,12 +191,12 @@
 </tr>
 <tr>
 <td align="center">18</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/oral_sex/images/0.png" width="50"></td>
-<td>口</td>
-<td align="center">2</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/huochailu/images/0.png" width="50"></td>
+<td>火柴撸</td>
+<td align="center">1</td>
 <td align="center">&nbsp;</td>
 <td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/oral_sex">oral_sex</a></td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/huochailu">huochailu</a></td>
 <td align="center">2025-05-27</td>
 </tr>
 <tr>
@@ -211,12 +211,12 @@
 </tr>
 <tr>
 <td align="center">20</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_angel/images/0.png" width="50"></td>
-<td>天使心</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_purple_spirit/images/0.png" width="50"></td>
+<td>紫域精灵</td>
 <td align="center">1</td>
 <td align="center">0</td>
 <td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_angel">fleshlight_angel</a></td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_purple_spirit">fleshlight_purple_spirit</a></td>
 <td align="center">2025-03-24</td>
 </tr>
 <tr>
@@ -231,26 +231,16 @@
 </tr>
 <tr>
 <td align="center">22</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_purple_spirit/images/0.png" width="50"></td>
-<td>紫域精灵</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_angel/images/0.png" width="50"></td>
+<td>天使心</td>
 <td align="center">1</td>
 <td align="center">0</td>
 <td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_purple_spirit">fleshlight_purple_spirit</a></td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_angel">fleshlight_angel</a></td>
 <td align="center">2025-03-24</td>
 </tr>
 <tr>
 <td align="center">23</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_cleaning_liquid/images/0.png" width="50"></td>
-<td>清洗液</td>
-<td align="center">1</td>
-<td align="center">0</td>
-<td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_cleaning_liquid">fleshlight_cleaning_liquid</a></td>
-<td align="center">2025-03-13</td>
-</tr>
-<tr>
-<td align="center">24</td>
 <td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_hoshino_alice/images/0.png" width="50"></td>
 <td>啦啦队偶像<br/>拉拉队偶像</td>
 <td align="center">1</td>
@@ -260,17 +250,7 @@
 <td align="center">2025-03-13</td>
 </tr>
 <tr>
-<td align="center">25</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_pure_buttocks/images/0.png" width="50"></td>
-<td>纯洁臀</td>
-<td align="center">1</td>
-<td align="center">0</td>
-<td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_pure_buttocks">fleshlight_pure_buttocks</a></td>
-<td align="center">2025-03-13</td>
-</tr>
-<tr>
-<td align="center">26</td>
+<td align="center">24</td>
 <td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_selena/images/0.png" width="50"></td>
 <td>魔女之森</td>
 <td align="center">1</td>
@@ -280,23 +260,43 @@
 <td align="center">2025-03-13</td>
 </tr>
 <tr>
-<td align="center">27</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_commemorative_edition_saint_sister/images/0.png" width="50"></td>
-<td>纪念版圣修女</td>
+<td align="center">25</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_cleaning_liquid/images/0.png" width="50"></td>
+<td>清洗液</td>
 <td align="center">1</td>
 <td align="center">0</td>
 <td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_commemorative_edition_saint_sister">fleshlight_commemorative_edition_saint_sister</a></td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_cleaning_liquid">fleshlight_cleaning_liquid</a></td>
+<td align="center">2025-03-13</td>
+</tr>
+<tr>
+<td align="center">26</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_pure_buttocks/images/0.png" width="50"></td>
+<td>纯洁臀</td>
+<td align="center">1</td>
+<td align="center">0</td>
+<td>&nbsp;</td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_pure_buttocks">fleshlight_pure_buttocks</a></td>
+<td align="center">2025-03-13</td>
+</tr>
+<tr>
+<td align="center">27</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_saint_sister/images/0.png" width="50"></td>
+<td>圣修女</td>
+<td align="center">1</td>
+<td align="center">0</td>
+<td>&nbsp;</td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_saint_sister">fleshlight_saint_sister</a></td>
 <td align="center">2024-12-21</td>
 </tr>
 <tr>
 <td align="center">28</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_idol_heartbeat/images/0.png" width="50"></td>
-<td>偶像心跳</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_taimanin_asgi/images/0.png" width="50"></td>
+<td>对魔忍</td>
 <td align="center">1</td>
 <td align="center">0</td>
 <td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_idol_heartbeat">fleshlight_idol_heartbeat</a></td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_taimanin_asgi">fleshlight_taimanin_asgi</a></td>
 <td align="center">2024-12-21</td>
 </tr>
 <tr>
@@ -311,26 +311,6 @@
 </tr>
 <tr>
 <td align="center">30</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_limited_edition_saint_sister/images/0.png" width="50"></td>
-<td>限定版圣修女</td>
-<td align="center">1</td>
-<td align="center">0</td>
-<td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_limited_edition_saint_sister">fleshlight_limited_edition_saint_sister</a></td>
-<td align="center">2024-12-21</td>
-</tr>
-<tr>
-<td align="center">31</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_liuli_zi/images/0.png" width="50"></td>
-<td>琉璃子</td>
-<td align="center">1</td>
-<td align="center">0</td>
-<td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_liuli_zi">fleshlight_liuli_zi</a></td>
-<td align="center">2024-12-21</td>
-</tr>
-<tr>
-<td align="center">32</td>
 <td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_machinery/images/0.png" width="50"></td>
 <td>机械龙女<br/>机械龙女EVA<br/>机械龙女eva</td>
 <td align="center">1</td>
@@ -340,13 +320,33 @@
 <td align="center">2024-12-21</td>
 </tr>
 <tr>
-<td align="center">33</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_saint_sister/images/0.png" width="50"></td>
-<td>圣修女</td>
+<td align="center">31</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_commemorative_edition_saint_sister/images/0.png" width="50"></td>
+<td>纪念版圣修女</td>
 <td align="center">1</td>
 <td align="center">0</td>
 <td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_saint_sister">fleshlight_saint_sister</a></td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_commemorative_edition_saint_sister">fleshlight_commemorative_edition_saint_sister</a></td>
+<td align="center">2024-12-21</td>
+</tr>
+<tr>
+<td align="center">32</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_liuli_zi/images/0.png" width="50"></td>
+<td>琉璃子</td>
+<td align="center">1</td>
+<td align="center">0</td>
+<td>&nbsp;</td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_liuli_zi">fleshlight_liuli_zi</a></td>
+<td align="center">2024-12-21</td>
+</tr>
+<tr>
+<td align="center">33</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_idol_heartbeat/images/0.png" width="50"></td>
+<td>偶像心跳</td>
+<td align="center">1</td>
+<td align="center">0</td>
+<td>&nbsp;</td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_idol_heartbeat">fleshlight_idol_heartbeat</a></td>
 <td align="center">2024-12-21</td>
 </tr>
 <tr>
@@ -361,12 +361,12 @@
 </tr>
 <tr>
 <td align="center">35</td>
-<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_taimanin_asgi/images/0.png" width="50"></td>
-<td>对魔忍</td>
+<td align="center"><img src="https://raw.githubusercontent.com/anyliew/crazy_emoji/main/emoji/fleshlight_limited_edition_saint_sister/images/0.png" width="50"></td>
+<td>限定版圣修女</td>
 <td align="center">1</td>
 <td align="center">0</td>
 <td>&nbsp;</td>
-<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_taimanin_asgi">fleshlight_taimanin_asgi</a></td>
+<td><a href="https://github.com/anyliew/crazy_emoji/tree/main/emoji/fleshlight_limited_edition_saint_sister">fleshlight_limited_edition_saint_sister</a></td>
 <td align="center">2024-12-21</td>
 </tr>
 </tbody>
