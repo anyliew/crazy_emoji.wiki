@@ -1,21 +1,26 @@
-### 📚教程
+### 📚 crazy_emoji Wiki
 
-#### 🪟Windows 系统使用教程
-* [教程](https://github.com/anyliew/meme_emoji_nsfw/wiki/Windows-%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+#### 🚀 安装部署
+- [🐧 Linux 使用教程](Install-Linux)
+- [🪟 Windows 使用教程](Install-Windows)
+- [🐳 Docker 部署](Install-Docker)
 
-#### 🐧Linux 系统使用教程
-* [教程](https://github.com/anyliew/meme_emoji_nsfw/wiki/Linux-%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+#### ⚙️ 配置与使用
+- [配置文件详解](Configuration)
+- [命令行制作表情](Usage-CLI)
+- [接入聊天机器人](Usage-Bot)
 
-### 😀表情列表
+#### 🧩 兼容与排错
+- [版本兼容说明](Compatibility)
+- [常见问题 FAQ](FAQ)
 
-#### 😉名称排序  A-Z
+#### 😀 表情列表
+- [名称排序 A-Z](emoji_list)
+- [时间排序 新-旧](emoji_keywords)
 
-* [表情列表](https://github.com/anyliew/meme_emoji_nsfw/wiki/%E8%A1%A8%E6%83%85%E5%88%97%E8%A1%A8)
+---
 
-#### 🥰时间排序  新-旧
-
-* [表情列表](https://github.com/anyliew/meme_emoji_nsfw/wiki/emoji_list)
-
-### QQ Group
-* [进群注意事项](https://github.com/anyliew/meme_emoji_nsfw/wiki/qq_group)
-
+- [🏠 首页](Home)
+- [📦 主仓库](https://github.com/anyliew/crazy_emoji)
+- [🐛 问题反馈](https://github.com/anyliew/crazy_emoji/issues)
+- [🐧 QQ 群](qq_group)

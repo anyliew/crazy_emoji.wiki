@@ -1,5 +1,7 @@
+import sys
 from pathlib import Path
 from typing import Any
+from datetime import datetime, timezone, timedelta
 
 import filetype
 from arclet.alconna import TextFormatter
@@ -7,31 +9,56 @@ from meme_generator import get_memes
 from meme_generator.meme import Meme
 from pil_utils import BuildImage
 
+_SGT = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
+
 memes = sorted(get_memes(), key=lambda meme: meme.key)
 
-current_path = Path(__file__).parent
+current_path = Path(__file__).parent.parent
 image_path = current_path / "images"
 thumb_path = current_path / "thumbs"
-md_path = current_path / "表情列表.md"
+md_path = current_path / "emoji_list.md"
 
 image_path.mkdir(exist_ok=True, parents=True)
 thumb_path.mkdir(exist_ok=True, parents=True)
+
+# 是否强制重建已有预览图（GitHub Actions 每次生成都带 --force）
+FORCE = "--force" in sys.argv
+
+# 历史残留文件（同名不同扩展名）会被移到这里，而不是直接删除，便于回溯。
+# 放在仓库父目录（同一磁盘）以避免跨盘 rename 失败。
+STALE_DIR = current_path.parent / ".preview_stale"
+STALE_DIR.mkdir(exist_ok=True)
+
+
+def _discard(path: Path) -> None:
+    """把不再使用的预览文件移出仓库（不直接删除，避免误删）。"""
+    try:
+        path.rename(STALE_DIR / f"{path.parent.name}_{path.name}")
+    except OSError:
+        pass
+
+
+def _write_preview(folder: Path, name: str, content: bytes, ext: str) -> None:
+    """写入预览文件，并顺手清掉同名前缀但扩展名不同的历史残留。"""
+    target = folder / f"{name}.{ext}"
+    with open(target, "wb") as f:
+        f.write(content)
+    for old in folder.glob(f"{name}.*"):
+        if old != target:
+            _discard(old)
 
 
 def generate_preview_images():
     for meme in memes:
 
         def generate_image(name: str, args: dict[str, Any] = {}):
-            for path in image_path.iterdir():
-                if name == path.stem:
-                    return
+            if not FORCE and any(image_path.glob(f"{name}.*")):
+                return
 
             result = meme.generate_preview(args=args)
             content = result.getvalue()
             ext = filetype.guess_extension(content)
-            filename = f"{name}.{ext}"
-            with open(image_path / filename, "wb") as f:
-                f.write(content)
+            _write_preview(image_path, name, content, ext)
 
             img = BuildImage.open(result)
             if img.width > 150:
@@ -40,9 +67,7 @@ def generate_preview_images():
                 result_resized = img.save_jpg()
             content_resized = result_resized.getvalue()
             ext_resized = filetype.guess_extension(content_resized)
-            filename_resized = f"{name}.{ext_resized}"
-            with open(thumb_path / filename_resized, "wb") as f:
-                f.write(content_resized)
+            _write_preview(thumb_path, name, content_resized, ext_resized)
 
         generate_image(meme.key)
         if args := meme.params_type.args_type:
@@ -110,15 +135,18 @@ def meme_doc(meme: Meme) -> str:
             )
 
     def image_doc(name: str) -> str:
-        img_path = Path()
-        tmb_path = Path()
-        for path in image_path.iterdir():
-            if name == path.stem:
-                img_path = path.relative_to(current_path)
-        for path in thumb_path.iterdir():
-            if name == path.stem:
-                tmb_path = path.relative_to(current_path)
-        return f"[![]({tmb_path})]({img_path})"
+        def pick(folder: Path) -> Path | None:
+            matched = [p for p in folder.iterdir() if p.stem == name]
+            return matched[0].relative_to(current_path) if matched else None
+
+        img_path = pick(image_path)
+        tmb_path = pick(thumb_path)
+        if img_path is None:
+            return "> ⚠️ 预览生成失败"
+        if tmb_path is None:
+            return f"[{img_path.as_posix()}]({img_path.as_posix()})"
+        # 统一用正斜杠，避免 Windows 下的反斜杠被 Markdown 当作转义符
+        return f"[![]({tmb_path.as_posix()})]({img_path.as_posix()})"
 
     preview_image = ""
     if args := meme.params_type.args_type:
@@ -156,10 +184,15 @@ def generate_toc():
 
 
 def generate_doc():
-    doc = "以下为表情的关键词、所需参数等信息及表情预览\n\n按照表情的 `key` 排列\n\n\n"
+    doc = (
+        "# ✨ 表情列表（按 key 排序）\n\n"
+        f"**🎈总表情数：{len(memes)}**\n\n"
+        f"> 🤖 由 GitHub Actions 自动更新 · 执行时间（SGT/UTC+8）：{_SGT}\n\n"
+        "以下为表情的关键词、所需参数等信息及表情预览\n\n按照表情的 `key` 排列\n\n\n"
+    )
     doc += generate_toc() + "\n\n\n"
     doc += "\n\n".join(meme_doc(meme) for meme in memes) + "\n"
-    with open(md_path, "w") as f:
+    with open(md_path, "w", encoding="utf-8") as f:
         f.write(doc)
 
 
